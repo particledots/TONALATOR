@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Parameters zoom="3" preset="6" pluginVersion="0.1.0">
+  <PARAM id="ampMode" value="1.0"/>
+  <PARAM id="coarse" value="-26.94281959533691"/>
+  <PARAM id="envAttack" value="0.6319242715835571"/>
+  <PARAM id="envDecay" value="0.3973009884357452"/>
+  <PARAM id="envRelease" value="0.295967310667038"/>
+  <PARAM id="envSustain" value="0.6778651475906372"/>
+  <PARAM id="fine" value="0.5332181453704834"/>
+  <PARAM id="fmDepth" value="0.707034707069397"/>
+  <PARAM id="fmFrom" value="1.0"/>
+  <PARAM id="fold" value="0.01971278712153435"/>
+  <PARAM id="foldFrom" value="12.0"/>
+  <PARAM id="foldMod" value="0.2437143325805664"/>
+  <PARAM id="glide" value="0.04817510396242142"/>
+  <PARAM id="lfoRate" value="0.046635951846838"/>
+  <PARAM id="lfoWave" value="4.0"/>
+  <PARAM id="mixFold" value="0.7614642977714539"/>
+  <PARAM id="mixSaw" value="0.5582501292228699"/>
+  <PARAM id="mixSine" value="0.7832294702529907"/>
+  <PARAM id="mixSquare" value="0.2903796136379242"/>
+  <PARAM id="mixTri" value="0.07303453236818314"/>
+  <PARAM id="pitchKey" value="9.0"/>
+  <PARAM id="pitchScale" value="12.0"/>
+  <PARAM id="pitchSnap" value="2.0"/>
+  <PARAM id="quality" value="1.0"/>
+  <PARAM id="scGain" value="21.88116455078125"/>
+  <PARAM id="srcFine" value="0.9223771095275879"/>
+  <PARAM id="srcKeys" value="1.0"/>
+  <PARAM id="srcRatio" value="6.0"/>
+  <PARAM id="srcWave" value="3.0"/>
+  <PARAM id="syncFrom" value="1.0"/>
+  <PARAM id="velocity" value="0.540009617805481"/>
+  <PARAM id="voices" value="6.0"/>
+  <PARAM id="volume" value="0.3024765849113464"/>
+</Parameters>

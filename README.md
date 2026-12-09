@@ -5,7 +5,7 @@ saw, triangle and sine outputs and a wavefolder that folds the sine, with linear
 Inspired by the Instruō tòna. It is not a copy, contains no Instruō code or artwork, and is not affiliated with
 Instruō. The module's manual was used only to understand what the controls do.
 
-Status: **version 0.1.0, waiting for its test in Logic.**
+Status: **finished (version 0.1.0).** Tested in Logic on both Macs and works.
 
 ## The panel
 
@@ -183,4 +183,15 @@ One milestone (0.1.0) with everything above, including the factory presets. Test
 
 ## Test results
 
-Not yet tested in Logic.
+**0.1.0, 2026-12-08: works.** Tested in Logic on both Macs (M4 Mac mini and the Intel Mac), build of commit eb42850
+(Actions run 48194193750). Reported working:
+
+1. Install.
+2. Opening the plugin and playing.
+3. The Wavefold slider.
+4. Linear FM.
+5. Hard sync.
+6. The presets: all of them.
+7. Side chain.
+8. Switching Quality with a chord held: no issues detected.
+9. Resizing; save and reopen.
